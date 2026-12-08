@@ -14,6 +14,8 @@ Welcome to the textbook for the Collaborative Science for Biomedical Breakthroug
 
 This textbook provides an overview and explanation of the different workshops within the minor. It also includes some resources and thought-provoking questions to inspire interesting discussions. Each chapter is organized to cover the topics of a given week and provide navigation markers for our journey. It also includes information about the weekly assignments both individual and group.
 
+In 2025, an article under the title "Co-creating durable skills education: A case study of the collaborative science for biomedical breakthroughs minor" was published in the European Journal of Stem Education, concerning the creation, further development and evaluation of this minor and its associated learning tools. You can check out the full article [here] (https://research.tudelft.nl/en/publications/co-creating-durable-skills-education-a-case-study-of-the-collabor/).
+
 ```{admonition} On your own: Introduction
 :class: dropdown on-your-own-dropdown
 

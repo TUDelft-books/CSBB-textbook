@@ -23,11 +23,17 @@ Johanna Colgrove
 Hylkje Geertsema
 [Faculty of Applied Sciences, Department of Imaging Physics, TU Delft] [h.j.geertsema@tudelft.nl] [ORCID 0000-0001-5808-0611]
 
+Éva Kalmár 
+[Faculty of Industrial Design, Department Design, Organisation and Strategy, TU Delft] [e.kalmar-1@tudelft.nl] [ORCID 0000-0003-4616-8047]
+
 Andrea Lolli
 [Department of Oral & Maxillofacial Surgery, Erasmus MC University Medical Center Rotterdam] [a.lolli@erasmusmc.nl] [ORCID 0009-0004-1144-7745 ]
 
 Dimphna Meijer
 [Faculty of Applied Sciences, Department of Bionanoscience, TU Delft] [d.h.m.meijer@tudelft.nl] [ORCID 0000-0002-2010-8751]
+
+Roberto Narcisi
+[Department of Orthopaedics & Sports Medicine, Erasmus MC] [r.narcisi@erasmusmc.nl] [ORCID 0000-0003-0521-8618]
 
 Martijn Wackers
 [Faculty of Technology, Policy, and Management, Centre for Languages and Academic Skills, TU Delft] [m.j.y.wackers@tudelft.nl] [ORCID 0009-0002-9228-5463]  
@@ -38,6 +44,25 @@ Verena Zinschitz
 Tanvi Nagpure
 [Student Biomedical Engineering, Faculty of Mechanical Engineering, TU Delft] [T.P.Nagpure@student.tudelft.nl]
 
+## Past Contributors
+
+Hegias Mira Bontenbal, Erasmus University-Rotterdam, Erasmus Medical Center, Development Biology 
+
+Nadia Metoui, TU Delft, Faculty of Technology, Policy and Management,  Information and Communication Technology
+
+Alin Mateescu, TU Delft and Erasmus University-Rotterdam, Nanobiology student
+
+_All affiliations are those at the time of contribution._
+
+## Illustrations and graphics
+
+Sandra Lousberg, RISBO
+
+Johanna Colgrove
+
+Verena Zinschitz
+
+Polina Kairiūkštytė, Nanobiology Student
 
 <!-- KEYWORDS -->
 <!--List of keywords <keyword 1>, <keyword 2>, <keyword 3>, ... -->

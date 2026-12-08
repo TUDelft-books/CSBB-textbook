@@ -1,10 +1,10 @@
 format: jb-book
-root: Home
+root: Introduction
 
 parts:
   - caption: Introduction
     chapters:
-    - file: Introduction.md
+    - file: About.md
     - file: Colophon.md
   - caption: Quarter 1 - Understanding Questions
     chapters:
