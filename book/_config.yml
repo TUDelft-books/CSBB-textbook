@@ -25,6 +25,13 @@ only_build_toc_files: true
 # Static files
 sphinx:
   config:
+    html_title: "CSBB Textbook"
+    
+    html_theme_options:
+      home_page_in_toc: true
+      show_navbar_depth: 2
+      max_navbar_depth: 4
+
     html_extra_path:
       - pdf
     html_static_path:

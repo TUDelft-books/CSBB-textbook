@@ -707,6 +707,17 @@ div.example button.dual-btn span:not(.active) {
     background-color: var(--tud-raspberry-mid);
   }
 
+  /* Display textbook title below the logo */
+  .bd-sidebar-primary .navbar-brand::after {
+      content: "CSBB Textbook";
+      display: block;
+      font-size: 1.7rem;
+      font-weight: 600;
+      margin-top: 1.2rem;
+      margin-bottom: -0.8rem;
+      color: var(--pst-color-text-base);
+  }
+
 .tud-red {color: var(--tud-red);}
 .tud-blue {color: var(--tud-blue);}
 .tud-green {color: var(--tud-green);}
