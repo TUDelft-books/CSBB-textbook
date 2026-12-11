@@ -1,7 +1,7 @@
 ```{figure} ../images/week5.jpeg
 :name: week5image
 ```
-# Week 5: Stakeholders
+# Week 1.5: Stakeholders
 
 This week, we will be talking about stakeholders. What are they? Why do we care about stakeholders? How do they impact what we are doing? Whether you have heard of the term stakeholders before or not—being aware of who they are and how they affect your research, and actions can help you produce a result that best fits the circumstances and expectations.
 
