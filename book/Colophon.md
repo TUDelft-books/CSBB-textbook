@@ -39,10 +39,10 @@ Martijn Wackers
 [Faculty of Technology, Policy, and Management, Centre for Languages and Academic Skills, TU Delft] [m.j.y.wackers@tudelft.nl] [ORCID 0009-0002-9228-5463]  
 
 Verena Zinschitz
-[Student Nanobiology, Faculty  of Applied Sciences, TU Delft and Erasmus Medical Center, Erasmus University Rotterdam] [v.zinschitz@student.tudelft.nl]
+[Student Nanobiology, Faculty  of Applied Sciences, TU Delft and Erasmus Medical Center, Erasmus University Rotterdam] [v.zinschitz@student.tudelft.nl] [ORCID 0009-0009-2801-1661]
 
 Tanvi Nagpure
-[Student Biomedical Engineering, Faculty of Mechanical Engineering, TU Delft] [T.P.Nagpure@student.tudelft.nl]
+[Student Biomedical Engineering, Faculty of Mechanical Engineering, TU Delft] [T.P.Nagpure@student.tudelft.nl] [ORCID 0009-0004-1785-8000]
 
 ## Past Contributors
 
